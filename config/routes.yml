@@ -1,0 +1,5 @@
+pcadvancedoptician_wizard:
+  path: /pcadvancedoptician/wizard
+  methods: [POST]
+  defaults:
+    _controller: 'PcAdvancedOpticianWizardGraduationModuleFrontController::postProcess'

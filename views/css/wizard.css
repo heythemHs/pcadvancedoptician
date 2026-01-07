@@ -1,0 +1,48 @@
+.pcadvancedoptician {
+  border: 1px solid #e5e5e5;
+  padding: 20px;
+  margin-top: 20px;
+  background: #fff;
+}
+
+.pcadvancedoptician__steps {
+  display: grid;
+  gap: 16px;
+}
+
+.pcadvancedoptician__step {
+  border: 1px solid #f0f0f0;
+  padding: 16px;
+  border-radius: 4px;
+  background: #fafafa;
+}
+
+.pcadvancedoptician__options {
+  display: grid;
+  gap: 8px;
+}
+
+.pcadvancedoptician__option {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.pcadvancedoptician__graduation {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.pcadvancedoptician__eye input {
+  display: block;
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+.pcadvancedoptician__summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
